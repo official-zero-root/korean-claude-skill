@@ -8,6 +8,7 @@
 | 스킬 | 설명 |
 |------|------|
 | [korean-commit-message](skills/korean-commit-message/SKILL.md) | 한국어 커밋 메시지 작성 규칙 |
+| [korean-meeting-notes](skills/korean-meeting-notes/SKILL.md) | 회의 메모를 일시·참석자·안건·결정 사항·할 일로 정리한 개조식 회의록 |
 
 더 많은 스킬이 추가될 예정입니다!
 
